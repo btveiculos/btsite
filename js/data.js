@@ -460,39 +460,6 @@ const VEHICLES = [
     ]
   },
   {
-    "id": 12,
-    "destaque": false,
-    "marca": "Chevrolet",
-    "modelo": "Classic",
-    "versao": "LS 1.0 4P Mec. G Completo",
-    "ano": 2014,
-    "anoModelo": 2015,
-    "km": 135000,
-    "uso": "usado",
-    "cambio": "manual",
-    "combustivel": "Flex",
-    "cor": "Branco",
-    "preco": 39900,
-    "img": "/carros/chevrolet-classic-2014-1795791678040-1.jpg",
-    "opcionais": [
-      "Ar-condicionado",
-      "Direção hidráulica",
-      "Vidros elétricos",
-      "Trava elétrica"
-    ],
-    "desc": "Classic LS 1.0 completo. Econômico e confiável.",
-    "fotos": [
-      "/carros/chevrolet-classic-2014-1795791678040-1.jpg",
-      "/carros/chevrolet-classic-2014-1794600587631-1.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-4.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-1.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-2.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-3.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-5.jpg",
-      "/carros/chevrolet-classic-2014-1787666498340-6.jpg"
-    ]
-  },
-  {
     "id": 14,
     "destaque": false,
     "marca": "Renault",
