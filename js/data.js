@@ -82,7 +82,7 @@ const VEHICLES = [
     "cambio": "automático",
     "combustivel": "Diesel",
     "cor": "Branco",
-    "preco": 138900,
+    "preco": 133900,
     "img": "/carros/fiat-toro-2023-1794597064134-1.jpg",
     "opcionais": [
       "Ar-condicionado",
