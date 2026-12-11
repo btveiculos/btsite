@@ -30,8 +30,6 @@ const VEHICLES = [
       "/carros/veiculo-1797008706412-7.jpg",
       "/carros/veiculo-1797008706412-12.jpg",
       "/carros/veiculo-1797008706412-14.jpg",
-      "/carros/veiculo-1797008706412-17.jpg",
-      "/carros/veiculo-1797008706412-18.jpg",
       "/carros/veiculo-1797008706412-3.jpg",
       "/carros/veiculo-1797008706412-8.jpg",
       "/carros/veiculo-1797008706412-10.jpg",
