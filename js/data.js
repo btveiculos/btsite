@@ -57,7 +57,7 @@ const VEHICLES = [
     "cambio": "automático",
     "combustivel": "Flex",
     "cor": "BRANCA",
-    "preco": 19900,
+    "preco": 17900,
     "img": "/carros/veiculo-1797008706412-1.jpg",
     "opcionais": [],
     "desc": "",
