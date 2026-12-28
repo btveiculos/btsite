@@ -780,7 +780,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Prata",
-    "preco": 57900,
+    "preco": 48900,
     "img": "/carros/renault-kwid-2023-1796657662229-1.jpg",
     "opcionais": [
       "Ar-condicionado",
