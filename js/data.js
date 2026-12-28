@@ -589,7 +589,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Cinza",
-    "preco": 72500,
+    "preco": 66900,
     "img": "/carros/citroen-c3-2024-1796389869460-1.jpg",
     "opcionais": [
       "Ar-condicionado",
