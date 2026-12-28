@@ -551,7 +551,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Azul",
-    "preco": 78900,
+    "preco": 74900,
     "img": "/carros/hyundai-hb20s-2025-1796389854871-1.jpg",
     "opcionais": [
       "Ar-condicionado",
