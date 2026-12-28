@@ -338,7 +338,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Prata",
-    "preco": 57400,
+    "preco": 53900,
     "img": "/carros/volkswagen-fox-2016-1796389683183-1.jpg",
     "opcionais": [
       "Ar-condicionado",
