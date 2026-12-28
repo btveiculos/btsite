@@ -815,7 +815,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Cinza",
-    "preco": 76900,
+    "preco": 69900,
     "img": "/carros/volkswagen-polo-2024-1796657692902-1.jpg",
     "opcionais": [
       "Vidros elétricos",
