@@ -477,7 +477,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Branco",
-    "preco": 72900,
+    "preco": 69900,
     "img": "/carros/chevrolet-onix-plus-2024-1796389825251-1.jpg",
     "opcionais": [
       "Ar-condicionado",
