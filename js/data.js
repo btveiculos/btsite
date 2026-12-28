@@ -406,7 +406,7 @@ const VEHICLES = [
     "cambio": "automático",
     "combustivel": "Flex",
     "cor": "Prata",
-    "preco": 59900,
+    "preco": 52900,
     "img": "/carros/fiat-argo-2018-1796389747230-1.jpg",
     "opcionais": [
       "Ar-condicionado",
