@@ -742,7 +742,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Prata",
-    "preco": 49900,
+    "preco": 42900,
     "img": "/carros/fiat-mobi-2019-1796657479652-1.jpg",
     "opcionais": [
       "Ar-condicionado",
