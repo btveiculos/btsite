@@ -230,7 +230,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Cinza",
-    "preco": 94900,
+    "preco": 93900,
     "img": "/carros/volkswagen-saveiro-2024-1796389640403-1.jpg",
     "opcionais": [
       "Ar-condicionado",
