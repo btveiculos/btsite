@@ -852,7 +852,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Branco",
-    "preco": 55900,
+    "preco": 58900,
     "img": "/carros/chevrolet-onix-2017-1796657709201-1.jpg",
     "opcionais": [
       "Ar-condicionado",
