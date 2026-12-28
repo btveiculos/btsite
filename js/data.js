@@ -632,7 +632,7 @@ const VEHICLES = [
     "cambio": "automático",
     "combustivel": "Flex",
     "cor": "Cinza",
-    "preco": 89900,
+    "preco": 84900,
     "img": "/carros/toyota-corolla-2014-1796389919511-1.jpg",
     "opcionais": [
       "Ar-condicionado",
