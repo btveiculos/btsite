@@ -302,7 +302,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Preto",
-    "preco": 59900,
+    "preco": 54900,
     "img": "/carros/volkswagen-voyage-2022-1796389669742-1.jpg",
     "opcionais": [
       "Ar-condicionado",
