@@ -93,7 +93,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Branco",
-    "preco": 44900,
+    "preco": 39900,
     "img": "/carros/volkswagen-fox-1-0-8v-g2-2013-1796389553898-1.jpg",
     "opcionais": [
       "Ar-condicionado",
