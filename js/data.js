@@ -445,7 +445,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Preto",
-    "preco": 39900,
+    "preco": 35900,
     "img": "/carros/ford-fiesta-2011-1796389768039-1.jpg",
     "opcionais": [
       "Ar-condicionado",
