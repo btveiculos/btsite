@@ -370,7 +370,7 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Prata",
-    "preco": 39900,
+    "preco": 34900,
     "img": "/carros/fiat-linea-2010-1796389702543-1.jpg",
     "opcionais": [
       "Ar-condicionado",
