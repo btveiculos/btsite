@@ -255,7 +255,7 @@ const VEHICLES = [
     "id": 1789063195673,
     "destaque": false,
     "marca": "Fiat",
-    "modelo": "Fiat Idea 1.4",
+    "modelo": "Idea 1.4",
     "versao": "Idea 1.4 ELX FLEX",
     "ano": 2006,
     "anoModelo": 2007,
