@@ -193,7 +193,7 @@ const VEHICLES = [
     "anoModelo": 2021,
     "km": 65222,
     "uso": "seminovo",
-    "cambio": "manual",
+    "cambio": "automático",
     "combustivel": "Flex",
     "cor": "Preto",
     "preco": 95900,
