@@ -514,8 +514,8 @@ const VEHICLES = [
     "cambio": "manual",
     "combustivel": "Flex",
     "cor": "Branco",
-    "preco": 59900,
-    "img": "/carros/renault-kwid-zen-2023-1796389841425-1.jpg",
+    "preco": 48900,
+    "img": "/carros/renault-kwid-zen-2023-4.jpg",
     "opcionais": [
       "Ar-condicionado",
       "Direção elétrica",
@@ -524,8 +524,6 @@ const VEHICLES = [
     ],
     "desc": "Kwid Zen 1.0 completo. Compacto e econômico.",
     "fotos": [
-      "/carros/renault-kwid-zen-2023-1796389841425-1.jpg",
-      "/carros/renault-kwid-zen-2023-1794600769762-1.jpg",
       "/carros/renault-kwid-zen-2023-4.jpg",
       "/carros/renault-kwid-zen-2023-10.jpg",
       "/carros/renault-kwid-zen-2023-1.jpg",
