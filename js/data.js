@@ -160,7 +160,7 @@ const VEHICLES = [
     "anoModelo": 2023,
     "km": 65775,
     "uso": "seminovo",
-    "cambio": "manual",
+    "cambio": "automático",
     "combustivel": "Gasolina",
     "cor": "Azul",
     "preco": 129500,
