@@ -15,11 +15,10 @@ const VEHICLES = [
     "combustivel": "Flex",
     "cor": "Preto",
     "preco": 80900,
-    "img": "/carros/veiculo-1797610573698-22.jpg",
+    "img": "/carros/veiculo-1797610573698-1.jpg",
     "opcionais": [],
     "desc": "",
     "fotos": [
-      "/carros/veiculo-1797610573698-22.jpg",
       "/carros/veiculo-1797610573698-1.jpg",
       "/carros/veiculo-1797610573698-2.jpg",
       "/carros/veiculo-1797610573698-3.jpg",
